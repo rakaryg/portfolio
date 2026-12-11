@@ -6,12 +6,16 @@ import Books from "@/components/Books";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#030014] text-white selection:bg-purple-500 selection:text-white">
-      <Navbar />
-      <Hero />
-      <Skills />
-      <Books />
-      <Footer />
-    </main>
+    <div id="top" className="min-h-screen sm:px-4 sm:py-6">
+      <div className="max-w-[960px] mx-auto bg-white web2-shell sm:rounded-[6px] overflow-hidden selection:bg-[#2d72b8] selection:text-white">
+        <Navbar />
+        <main className="p-4 sm:p-5 space-y-5 bg-white">
+          <Hero />
+          <Skills />
+          <Books />
+        </main>
+        <Footer />
+      </div>
+    </div>
   );
 }

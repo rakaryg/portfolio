@@ -1,3 +1,17 @@
 export const colors = {
   green: "#008000",
-};
+  greenDark: "#005700",
+  greenBright: "#4fb84f",
+  blue: "#1c5796",
+  blueDark: "#133d6b",
+  blueBright: "#4f93d4",
+  link: "#0b5394",
+  canvas: "#d3dce6",
+  surface: "#ffffff",
+  panel: "#f5f8fb",
+  border: "#a8bdd4",
+  borderStrong: "#8fa4bb",
+  text: "#1f2d3d",
+  textMuted: "#4f6275",
+  star: "#e59b00",
+} as const;

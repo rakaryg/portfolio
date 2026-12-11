@@ -1,20 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --background: #030014;
-  --foreground: #ffffff;
-  --card-bg: rgba(255, 255, 255, 0.05);
-  --border-color: rgba(255, 255, 255, 0.1);
-  --primary: #008000;
-  --secondary: #008000;
+  --background: #d3dce6;
+  --foreground: #1f2d3d;
+  --card-bg: #f5f8fb;
+  --border-color: #a8bdd4;
+  --primary: #1c5796;
+  --secondary: #2d72b8;
   --accent: #008000;
+  --font-classic-sans: Verdana, Tahoma, "Lucida Grande", Arial, sans-serif;
+  --font-classic-heading: "Trebuchet MS", "Lucida Grande", "Lucida Sans Unicode", Tahoma, sans-serif;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter);
-  --font-heading: var(--font-outfit);
+  --font-sans: var(--font-classic-sans);
+  --font-heading: var(--font-classic-heading);
 
   --color-primary: var(--primary);
   --color-secondary: var(--secondary);
@@ -24,9 +26,9 @@
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: var(--font-inter);
+  font-family: var(--font-classic-sans);
 }
 
 h1,
@@ -35,20 +37,219 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading);
+  font-family: var(--font-classic-heading);
 }
 
-/* Custom Scrollbar */
+/* Era 2005-2010 Web 2.0 utility classes */
+.web2-page-bg {
+  background-color: #d3dce6;
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.24) 0px,
+      rgba(255, 255, 255, 0.24) 2px,
+      transparent 2px,
+      transparent 7px
+    ),
+    linear-gradient(180deg, #b5c7dc 0%, #dce4ed 240px, #d3dce6 100%);
+  background-attachment: fixed;
+}
+
+.web2-shell {
+  border: 1px solid #8fa4bb;
+  box-shadow:
+    0 3px 14px rgba(20, 42, 68, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.web2-gloss-blue {
+  background: linear-gradient(
+    180deg,
+    #5295d6 0%,
+    #2d72b8 49%,
+    #1c5796 50%,
+    #2362a6 100%
+  );
+  border-color: #133d6b;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 0 rgba(10, 34, 62, 0.35);
+  text-shadow: 0 -1px 0 rgba(10, 32, 58, 0.55);
+}
+
+.web2-gloss-green {
+  background: linear-gradient(
+    180deg,
+    #57bd57 0%,
+    #239923 49%,
+    #008000 50%,
+    #0d8d0d 100%
+  );
+  border: 1px solid #005700;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 1px 2px rgba(0, 0, 0, 0.18);
+  text-shadow: 0 -1px 0 rgba(0, 56, 0, 0.6);
+  transition: filter 120ms ease, box-shadow 120ms ease;
+}
+
+.web2-gloss-green:hover {
+  filter: brightness(1.07);
+}
+
+.web2-gloss-green:active {
+  background: linear-gradient(
+    180deg,
+    #006d00 0%,
+    #008000 55%,
+    #239923 100%
+  );
+  box-shadow: inset 0 2px 3px rgba(0, 40, 0, 0.45);
+}
+
+.web2-gloss-green:focus-visible,
+.web2-btn-silver:focus-visible,
+.web2-tab:focus-visible {
+  outline: 2px solid #0b5394;
+  outline-offset: 2px;
+}
+
+.web2-btn-silver {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #eef3f8 49%,
+    #dce6f0 50%,
+    #e8eff6 100%
+  );
+  border: 1px solid #96acc4;
+  color: #1f2d3d;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 1px 1px rgba(0, 0, 0, 0.08);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.web2-btn-silver:hover {
+  border-color: #6d89a8;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #f4f8fc 49%,
+    #e4edf7 50%,
+    #eef4fa 100%
+  );
+}
+
+.web2-btn-silver:active {
+  background: linear-gradient(180deg, #d7e2ee 0%, #e7eff7 100%);
+  box-shadow: inset 0 1px 2px rgba(24, 48, 78, 0.25);
+}
+
+.web2-panel {
+  background: #ffffff;
+  border: 1px solid #a8bdd4;
+  border-radius: 4px;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 1px 2px rgba(24, 48, 78, 0.08);
+}
+
+.web2-panel-header {
+  background: linear-gradient(
+    180deg,
+    #f5f9fc 0%,
+    #e4edf6 49%,
+    #d6e3f0 50%,
+    #e2ecf6 100%
+  );
+  border-bottom: 1px solid #a8bdd4;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.web2-tab {
+  background: linear-gradient(
+    180deg,
+    #edf3f9 0%,
+    #dce6f2 49%,
+    #cedceb 50%,
+    #dbe6f2 100%
+  );
+  border: 1px solid #96adc6;
+  border-bottom: 1px solid #8fa4bb;
+  color: #1f3c5c;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.web2-tab:hover {
+  color: #008000;
+  background: linear-gradient(180deg, #ffffff 0%, #eef5fb 55%, #e2edf8 100%);
+}
+
+.web2-tab-active {
+  background: linear-gradient(180deg, #ffffff 0%, #f7fafd 100%);
+  border-color: #8fa4bb;
+  border-bottom-color: #ffffff;
+  color: #133d6b;
+}
+
+.web2-book-frame {
+  border: 1px solid rgba(19, 41, 66, 0.35);
+  box-shadow:
+    3px 4px 8px rgba(17, 36, 58, 0.28),
+    0 1px 2px rgba(0, 0, 0, 0.16);
+  background-color: #dce5ef;
+}
+
+.web2-book-spine {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.28) 0px,
+    rgba(255, 255, 255, 0.32) 3px,
+    rgba(0, 0, 0, 0.12) 6px,
+    transparent 11px
+  );
+}
+
+.web2-book-sheen {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(255, 255, 255, 0.06) 38%,
+    transparent 40%
+  );
+}
+
+/* Classic Scrollbar */
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 11px;
 }
 ::-webkit-scrollbar-track {
-  background: #000;
+  background: #e3ebf3;
+  border-left: 1px solid #c0d0e0;
 }
 ::-webkit-scrollbar-thumb {
-  background: #008000;
-  border-radius: 5px;
+  background: linear-gradient(90deg, #8aa7c7 0%, #6487ad 50%, #52769d 100%);
+  border: 1px solid #456588;
+  border-radius: 2px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #008000;
+  background: linear-gradient(90deg, #43a343 0%, #008000 100%);
+  border-color: #005700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

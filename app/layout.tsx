@@ -13,7 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="web2-page-bg text-[#1f2d3d] text-[13px] leading-relaxed overflow-y-scroll overflow-x-hidden antialiased">
+      <body className="paper-bg text-[#222222] text-[13px] leading-[1.6] overflow-y-scroll overflow-x-hidden">
         {children}
       </body>
     </html>

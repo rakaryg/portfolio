@@ -1,19 +1,23 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Skills from "@/components/Skills";
-import Footer from "@/components/Footer";
 import Books from "@/components/Books";
+import Sidebar from "@/components/Sidebar";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
     <div id="top" className="min-h-screen sm:px-4 sm:py-6">
-      <div className="max-w-[960px] mx-auto bg-white web2-shell sm:rounded-[6px] overflow-hidden selection:bg-[#2d72b8] selection:text-white">
+      <div className="max-w-[900px] mx-auto bg-white sheet-frame selection:bg-[#24476b] selection:text-white">
         <Navbar />
-        <main className="p-4 sm:p-5 space-y-5 bg-white">
-          <Hero />
-          <Skills />
-          <Books />
-        </main>
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_240px]">
+          <main className="p-5 sm:p-7 space-y-7 bg-white min-w-0">
+            <Hero />
+            <Skills />
+            <Books />
+          </main>
+          <Sidebar />
+        </div>
         <Footer />
       </div>
     </div>
